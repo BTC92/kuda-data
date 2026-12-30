@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-30T12:00:35Z",
+  "issued": "2026-12-30T12:21:31Z",
   "cities": {
     "beograd": {
       "version": "2026-12-30T11:57",
@@ -66,5 +66,67 @@
         "sha512": "1f142a3268f9b6de60d0ccbc34bee2da291aa0ce6f34ddbb6b60179d685546cd0b2392bb94a4ca40b30f79d96e1933afeb318369922d9fb911f2f3635b400c9d"
       }
     }
-  }
+  },
+  "notices": [
+    {
+      "id": "ng2027-bg",
+      "city": "beograd",
+      "from": 20261230,
+      "to": 20270107,
+      "sr": [
+        "Prevoz za praznike: Beograd",
+        "31.12: gradske linije voze do 23 h. Linije 7L, 12, 15, 16, 17, 27, 33, 48, 53, 84, 88 i 95 voze od 22 do 4 h po posebnom redu, a umesto 29 i 40 voze 29A i 40A. No\u0107ne linije kre\u0107u u 22 h. Ti dodatni polasci nisu u aplikaciji.\n1, 2, 3. i 7.1: nedeljni red vo\u017enje.\n6.1: subotnji red vo\u017enje."
+      ],
+      "en": [
+        "Holiday service: Belgrade",
+        "31 Dec: city lines run until 23:00. Lines 7L, 12, 15, 16, 17, 27, 33, 48, 53, 84, 88 and 95 run a special timetable from 22:00 to 04:00, and 29A and 40A replace 29 and 40. Night lines start at 22:00. These extra departures are not in the app.\n1, 2, 3 and 7 Jan: Sunday timetable.\n6 Jan: Saturday timetable."
+      ],
+      "src": "Sekretarijat za javni prevoz"
+    },
+    {
+      "id": "ng2027-ni",
+      "city": "nis",
+      "from": 20261230,
+      "to": 20270107,
+      "sr": [
+        "Prevoz za praznike: Ni\u0161",
+        "31.12: autobusi se povla\u010de iz saobra\u0107aja izme\u0111u 20 i 21 h.\n1, 2, 3. i 7.1: nedeljni red vo\u017enje.\n6.1: posle 19 h autobusi se postepeno povla\u010de, pa poslednji polasci mogu da izostanu.\nDo 17.1. radnim danima va\u017ei letnji red vo\u017enje."
+      ],
+      "en": [
+        "Holiday service: Ni\u0161",
+        "31 Dec: buses stop running between 20:00 and 21:00.\n1, 2, 3 and 7 Jan: Sunday timetable.\n6 Jan: buses are gradually withdrawn after 19:00, so late departures may not run.\nUntil 17 Jan the summer timetable applies on weekdays."
+      ],
+      "src": "JKP Direkcija za javni prevoz grada Ni\u0161a"
+    },
+    {
+      "id": "ng2027-kg",
+      "city": "kragujevac",
+      "from": 20261230,
+      "to": 20270107,
+      "sr": [
+        "Prevoz za praznike: Kragujevac",
+        "31.12: poslednji polasci u 19 h.\n1. i 7.1: nema gradskog prevoza.\n2.1: nedeljni red vo\u017enje.\n6.1: nedeljni red vo\u017enje, poslednji polasci u 19 h."
+      ],
+      "en": [
+        "Holiday service: Kragujevac",
+        "31 Dec: last departures at 19:00.\n1 and 7 Jan: no public transport.\n2 Jan: Sunday timetable.\n6 Jan: Sunday timetable, last departures at 19:00."
+      ],
+      "src": "JKP \u0160umadija Kragujevac"
+    },
+    {
+      "id": "ng2027-su",
+      "city": "subotica",
+      "from": 20261230,
+      "to": 20270107,
+      "sr": [
+        "Prevoz za praznike: Subotica",
+        "31.12: autobusi voze do 21 h.\n1, 2. i 7.1: nedeljni red vo\u017enje."
+      ],
+      "en": [
+        "Holiday service: Subotica",
+        "31 Dec: buses run until 21:00.\n1, 2 and 7 Jan: Sunday timetable."
+      ],
+      "src": "Trans-Jug, PJ Subotica"
+    }
+  ]
 }
