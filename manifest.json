@@ -1,13 +1,13 @@
 {
-  "issued": "2026-12-24T14:07:09Z",
+  "issued": "2026-12-30T12:00:35Z",
   "cities": {
     "beograd": {
-      "version": "2026-12-24T12:54",
+      "version": "2026-12-30T11:57",
       "format": 3,
       "file": "beograd.json",
       "validUntil": "20291231",
-      "bytes": 3746828,
-      "sha512": "96d8b51b17cf6681b710369b793927f0c5d8ac664b2943b81b2fad9cb597e897d4dd24b00bf0d27efa6612f66948f717bf5c9326e2bb17d55038c23e62e57145",
+      "bytes": 3746989,
+      "sha512": "7b335be1afa08ac9fb9e56337230a7c0af760b2dfdc78a7397cd15645a00521421d30322b370ec6d567431f441ca6beed30c4c86a18804e5c302954ea87ea98a",
       "walk": {
         "file": "beograd.walk.txt",
         "bytes": 8014008,
@@ -15,12 +15,12 @@
       }
     },
     "kragujevac": {
-      "version": "2026-11-12T09:55",
+      "version": "2026-12-30T11:55",
       "format": 3,
       "file": "kragujevac.json",
       "validUntil": "20270331",
-      "bytes": 404600,
-      "sha512": "1aa3cfa7740c3512b1f374aecb86e24aa2ed89d6d70186ec2af0ce7cd12421884610171b2a0d3d8aaf78e3bc8438ca5ac727098404009e11d0dff4920dd6e719",
+      "bytes": 404745,
+      "sha512": "5dc148d98d0b599c6f94ba8438f3eed807d6bbe4bccd294a290c057342e425d0428848a54eb1e7d3a53965523f6e7c250908e74497fcea74b296f07c423b037d",
       "walk": {
         "file": "kragujevac.walk.txt",
         "bytes": 1353896,
@@ -28,12 +28,12 @@
       }
     },
     "nis": {
-      "version": "2026-11-12T09:54",
+      "version": "2026-12-30T11:55",
       "format": 3,
       "file": "nis.json",
-      "validUntil": "20261231",
-      "bytes": 132254,
-      "sha512": "dc5eeafdcd0d485f073e43971e60e9f82982e40ed7f79525ba46520ede7485481042bb8ce7aa4824393b90a2cec49852d9946313769ce575332f2471fec40ae3",
+      "validUntil": "20271231",
+      "bytes": 154693,
+      "sha512": "f514ff044587dee06aeddb14a94ab7223932c52af59edb2838196356641f6a5b04f6fb9174b489330b4799612a64cd468cd862625c12d173856103a88f08424e",
       "walk": {
         "file": "nis.walk.txt",
         "bytes": 702612,
@@ -41,16 +41,16 @@
       }
     },
     "subotica": {
-      "version": "2026-11-12T09:55",
+      "version": "2026-12-30T11:55",
       "format": 3,
       "file": "subotica.json",
-      "validUntil": "20230531",
-      "bytes": 61096,
-      "sha512": "e8411afcae747ee36e258e1e93fd965377365e2ff116395d750133bce86ee2f960e95b535b732e21a19fb36fc81d044cde3729b462126c264c7a5cbdcfdd5e88",
+      "validUntil": "20270701",
+      "bytes": 64563,
+      "sha512": "91fa3e51764acd6b3de10503abe9b4f223738d34de471b0056acd2e0c40e4097035a809624d264788fc36378c706180eec14f49736ed4c0a2d990f05110ba4aa",
       "walk": {
         "file": "subotica.walk.txt",
-        "bytes": 384480,
-        "sha512": "3fd31790e3bd2d96bbdb1deccf8ddf712fbff07d1d478fee12f1ebce0556b8c32c4b98703340e952e3d9b870e2d692b10e86a1192d5238ff0bad43161236a521"
+        "bytes": 384232,
+        "sha512": "2f4ec7f5a330e3489c973ed0db99dab2034a82785a3e7b7cd6cb4180e6dbab982fa19274bb3083c082ca0405878505ddbfabd70b5473528a1a9ef1f469b30f68"
       }
     },
     "uzice": {
